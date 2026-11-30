@@ -1,7 +1,33 @@
 {
- "updated_at": "2026-11-30T11:33:22.770870+09:00",
+ "updated_at": "2026-12-01T07:12:50.724245+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "https://www.town.shiga-hino.lg.jp/0000009073.html",
+   "title": "「広報ひの」12月号(No.797)を掲載しました",
+   "url": "https://www.town.shiga-hino.lg.jp/0000009073.html",
+   "summary": "",
+   "date": "2026-12-01T00:00:01+09:00",
+   "source_id": "town-news",
+   "source_name": "日野町 新着情報",
+   "source_short": "町",
+   "category": "town",
+   "tags": []
+  },
+  {
+   "id": "http://hino-town.site.ktaiwork.jp/?p=8502",
+   "title": "（注意喚起）東近江警察署からのお知らせ",
+   "url": "http://hino-town.site.ktaiwork.jp/?p=8502",
+   "summary": "□防災・防犯情報 ■11月26日午後4時ごろ、東近江市内の小学校付近において、不 &#8230; 続きを読む &#8594;",
+   "date": "2026-11-30T13:30:02+09:00",
+   "source_id": "hino-mail",
+   "source_name": "日野め〜る",
+   "source_short": "防災",
+   "category": "alert",
+   "tags": [
+    "kosodate"
+   ]
+  },
   {
    "id": "https://hinogurashi.net/info_hinozine024/",
    "title": "ヒノジン.024 田中敬史さん、麻貴子さんの記事を公開しました！",
@@ -3465,7 +3491,7 @@
   },
   {
    "id": "https://www.town.shiga-hino.lg.jp/0000003032.html",
-   "title": "学校給食「給食だより11月号」を掲載しました！",
+   "title": "学校給食「給食だより12月号」を掲載しました！",
    "url": "https://www.town.shiga-hino.lg.jp/0000003032.html",
    "summary": "幼稚園、小・中学校の給食献立表、給食だよりを掲載しています。",
    "date": "2026-09-01T00:00:00+09:00",
@@ -3920,9 +3946,9 @@
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZbFhQckp1Qm55QkpPOFVkZnpLanRQX09neEp2b3VGTUl3NjJmNDdYNWVsdnNIOTc5NkpCbko5d3N0QU9lZWVHRGtSOXQxMGNUZFdLeUJad0Iyb3FxRmc?oc=5",
-   "title": "滋賀県日野町の天気予報（きょう・あす・週間） - 日テレNEWS NNN",
+   "title": "滋賀県日野町の天気 - 日テレNEWS NNN",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZbFhQckp1Qm55QkpPOFVkZnpLanRQX09neEp2b3VGTUl3NjJmNDdYNWVsdnNIOTc5NkpCbko5d3N0QU9lZWVHRGtSOXQxMGNUZFdLeUJad0Iyb3FxRmc?oc=5",
-   "summary": "滋賀県日野町の天気予報（きょう・あす・週間）&nbsp;&nbsp;日テレNEWS NNN",
+   "summary": "滋賀県日野町の天気&nbsp;&nbsp;日テレNEWS NNN",
    "date": "2026-08-19T07:42:06+09:00",
    "source_id": "gnews",
    "source_name": "報道横断検索（Googleニュース）",
@@ -6077,9 +6103,9 @@
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6cXpmaUxZNjFQMFVZMTU4ZGI3MUsxQXh5MFlhWlVnRDgyU0hTTnZfTkNaQ0JsZWFqVnJfV3A2bFlKYk1oY2dKUGZ0UXJjVkF6WXlWSEk5cGtNLUhDUXZz?oc=5",
-   "title": "滋賀・日野町、地方創生伴走支援制度を活用 観光振興目指し県内初：ニュース - biz.chunichi.co.jp",
+   "title": "滋賀・日野町、地方創生伴走支援制度を活用 観光振興目指し県内初：ニュース - 中日BIZナビ",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6cXpmaUxZNjFQMFVZMTU4ZGI3MUsxQXh5MFlhWlVnRDgyU0hTTnZfTkNaQ0JsZWFqVnJfV3A2bFlKYk1oY2dKUGZ0UXJjVkF6WXlWSEk5cGtNLUhDUXZz?oc=5",
-   "summary": "滋賀・日野町、地方創生伴走支援制度を活用 観光振興目指し県内初：ニュース&nbsp;&nbsp;biz.chunichi.co.jp",
+   "summary": "滋賀・日野町、地方創生伴走支援制度を活用 観光振興目指し県内初：ニュース&nbsp;&nbsp;中日BIZナビ",
    "date": "2026-05-29T16:00:00+09:00",
    "source_id": "gnews",
    "source_name": "報道横断検索（Googleニュース）",
