@@ -1,28 +1,20 @@
 {
- "updated_at": "2026-12-01T07:12:50.805277+09:00",
+ "updated_at": "2026-12-01T18:46:51.086129+09:00",
  "days": [
   {
    "date": "2026-12-01",
    "label": "きょう",
    "md": "12/1（火）",
-   "weather": "晴れ 昼前 から 夕方 くもり",
+   "weather": "晴れ 夜のはじめ頃 くもり",
    "code": "101",
    "pops": [
-    {
-     "hour": 6,
-     "value": 0
-    },
-    {
-     "hour": 12,
-     "value": 10
-    },
     {
      "hour": 18,
      "value": 10
     }
    ],
    "high": null,
-   "low": 17
+   "low": null
   },
   {
    "date": "2026-12-02",
@@ -53,19 +45,13 @@
   },
   {
    "date": "2026-12-03",
-   "label": "12/3",
+   "label": "あさって",
    "md": "12/3（木）",
-   "weather": "くもり",
-   "code": "214",
-   "pops": [
-    {
-     "hour": 0,
-     "value": 60
-    }
-   ],
-   "high": 15,
-   "low": 9,
-   "weekly": true
+   "weather": "くもり 後 一時 雨",
+   "code": "212",
+   "pops": [],
+   "high": null,
+   "low": null
   },
   {
    "date": "2026-12-04",
@@ -80,7 +66,7 @@
     }
    ],
    "high": 14,
-   "low": 6,
+   "low": 5,
    "weekly": true
   },
   {
@@ -88,15 +74,15 @@
    "label": "12/5",
    "md": "12/5（土）",
    "weather": "くもり",
-   "code": "200",
+   "code": "201",
    "pops": [
     {
      "hour": 0,
-     "value": 40
+     "value": 30
     }
    ],
-   "high": 14,
-   "low": 6,
+   "high": 16,
+   "low": 4,
    "weekly": true
   },
   {
@@ -111,8 +97,8 @@
      "value": 50
     }
    ],
-   "high": 15,
-   "low": 10,
+   "high": 17,
+   "low": 9,
    "weekly": true
   },
   {
@@ -127,8 +113,8 @@
      "value": 60
     }
    ],
-   "high": 17,
-   "low": 12,
+   "high": 20,
+   "low": 13,
    "weekly": true
   }
  ],
