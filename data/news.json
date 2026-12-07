@@ -1,7 +1,21 @@
 {
- "updated_at": "2026-12-07T11:21:20.806801+09:00",
+ "updated_at": "2026-12-08T07:39:18.921023+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE9FU0dWd0d2aXRrNmwtUTM1aUNZZTZSZjlOSGpWT2Q3M29TLXNKUFRpRnVYYjdCVmtiU1ZSSlVVQnZtRHVCWjMyUkVYdm1FNTVhUURWVU9xT2xGMUZQUUwyZ2JVbEJvU3VsZWl4anl1ekYtUQ?oc=5",
+   "title": "「日野町事件」再審公判に向けた協議の進展を報告…再審・えん罪事件全国連絡会の総会 - 読売新聞",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9FU0dWd0d2aXRrNmwtUTM1aUNZZTZSZjlOSGpWT2Q3M29TLXNKUFRpRnVYYjdCVmtiU1ZSSlVVQnZtRHVCWjMyUkVYdm1FNTVhUURWVU9xT2xGMUZQUUwyZ2JVbEJvU3VsZWl4anl1ekYtUQ?oc=5",
+   "summary": "「日野町事件」再審公判に向けた協議の進展を報告…再審・えん罪事件全国連絡会の総会&nbsp;&nbsp;読売新聞",
+   "date": "2026-12-07T10:57:00+09:00",
+   "source_id": "gnews",
+   "source_name": "報道横断検索（Googleニュース）",
+   "source_short": "報道",
+   "category": "press",
+   "tags": [
+    "event"
+   ]
+  },
   {
    "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RUGQtOS02dWxNVkx6TVAwRV80NFVmZE9ZRkJ2bE43eHMtUGU1R0pqTE1CUzIzVHR0bWdBOHc0R2EtengxeURQMGZIYjhseVNVWGQ5M09HLURvd0R1?oc=5",
    "title": "42年前の「日野町事件」再審は来年春ごろか…無実訴えながら服役中に死亡した父に「嬉しい報告したい」 - Infoseek",
@@ -18,6 +32,20 @@
    "id": "http://hino-town.site.ktaiwork.jp/?p=8507",
    "title": "東近江警察署からのお知らせ",
    "url": "http://hino-town.site.ktaiwork.jp/?p=8507",
+   "summary": "□防災・防犯情報 ■本年11月30日に発信した不審者情報2件のうち、青色の服を着 &#8230; 続きを読む &#8594;",
+   "date": "2026-12-05T09:00:03+09:00",
+   "source_id": "hino-mail",
+   "source_name": "日野め〜る",
+   "source_short": "防災",
+   "category": "alert",
+   "tags": [
+    "alert"
+   ]
+  },
+  {
+   "id": "https://hino-town.site.ktaiwork.jp/?p=8507",
+   "title": "東近江警察署からのお知らせ",
+   "url": "https://hino-town.site.ktaiwork.jp/?p=8507",
    "summary": "□防災・防犯情報 ■本年11月30日に発信した不審者情報2件のうち、青色の服を着 &#8230; 続きを読む &#8594;",
    "date": "2026-12-05T09:00:03+09:00",
    "source_id": "hino-mail",
@@ -331,6 +359,20 @@
    ]
   },
   {
+   "id": "https://hino-town.site.ktaiwork.jp/?p=8504",
+   "title": "すくすく広場のお知らせ（12月）",
+   "url": "https://hino-town.site.ktaiwork.jp/?p=8504",
+   "summary": "□子育て支援情報 ■すくすく広場のお知らせ（12月） ■助産師・管理栄養士・保健 &#8230; 続きを読む &#8594;",
+   "date": "2026-12-02T09:00:04+09:00",
+   "source_id": "hino-mail",
+   "source_name": "日野め〜る",
+   "source_short": "防災",
+   "category": "alert",
+   "tags": [
+    "kosodate"
+   ]
+  },
+  {
    "id": "https://www.town.shiga-hino.lg.jp/0000009086.html",
    "title": "妊産婦等に対する遠方の分娩取扱施設等交通費および宿泊費助成について",
    "url": "https://www.town.shiga-hino.lg.jp/0000009086.html",
@@ -381,6 +423,20 @@
    ]
   },
   {
+   "id": "https://hino-town.site.ktaiwork.jp/?p=8502",
+   "title": "（注意喚起）東近江警察署からのお知らせ",
+   "url": "https://hino-town.site.ktaiwork.jp/?p=8502",
+   "summary": "□防災・防犯情報 ■11月26日午後4時ごろ、東近江市内の小学校付近において、不 &#8230; 続きを読む &#8594;",
+   "date": "2026-11-30T13:30:02+09:00",
+   "source_id": "hino-mail",
+   "source_name": "日野め〜る",
+   "source_short": "防災",
+   "category": "alert",
+   "tags": [
+    "kosodate"
+   ]
+  },
+  {
    "id": "https://hinogurashi.net/info_hinozine024/",
    "title": "ヒノジン.024 田中敬史さん、麻貴子さんの記事を公開しました！",
    "url": "https://hinogurashi.net/info_hinozine024/",
@@ -420,6 +476,33 @@
    "tags": []
   },
   {
+   "id": "https://hino-town.site.ktaiwork.jp/?p=8500",
+   "title": "【管理栄養士によるミニ講座同時開催】おもいでカフェ「茶のみ処わたむき」のお知らせについて",
+   "url": "https://hino-town.site.ktaiwork.jp/?p=8500",
+   "summary": "□高齢者支援情報 ■日時：令和8年11月27日（金曜日）10時から11時30分 &#8230; 続きを読む &#8594;",
+   "date": "2026-11-27T09:00:04+09:00",
+   "source_id": "hino-mail",
+   "source_name": "日野め〜る",
+   "source_short": "防災",
+   "category": "alert",
+   "tags": [
+    "event",
+    "senior"
+   ]
+  },
+  {
+   "id": "https://hino-town.site.ktaiwork.jp/?p=8498",
+   "title": "『日野町議会12月定例会議』のお知らせ",
+   "url": "https://hino-town.site.ktaiwork.jp/?p=8498",
+   "summary": "□議会情報 ■『日野町議会令和8年12月定例会議』の開催について ■会議日程：1 &#8230; 続きを読む &#8594;",
+   "date": "2026-11-27T09:00:04+09:00",
+   "source_id": "hino-mail",
+   "source_name": "日野め〜る",
+   "source_short": "防災",
+   "category": "alert",
+   "tags": []
+  },
+  {
    "id": "http://hino-town.site.ktaiwork.jp/?p=8496",
    "title": "おさんぽカードプレミアムチャージのお知らせ",
    "url": "http://hino-town.site.ktaiwork.jp/?p=8496",
@@ -432,8 +515,20 @@
    "tags": []
   },
   {
+   "id": "https://hino-town.site.ktaiwork.jp/?p=8496",
+   "title": "おさんぽカードプレミアムチャージのお知らせ",
+   "url": "https://hino-town.site.ktaiwork.jp/?p=8496",
+   "summary": "□住民生活情報 ■おさんぽカード会では、おさんぽプレミアムチャージを実施します &#8230; 続きを読む &#8594;",
+   "date": "2026-11-26T18:00:03+09:00",
+   "source_id": "hino-mail",
+   "source_name": "日野め〜る",
+   "source_short": "防災",
+   "category": "alert",
+   "tags": []
+  },
+  {
    "id": "https://www.town.shiga-hino.lg.jp/0000009081.html",
-   "title": "【日野町議会】令和8年12月定例会議について",
+   "title": "【日野町議会】令和8年12月定例会議の一般質問を掲載します",
    "url": "https://www.town.shiga-hino.lg.jp/0000009081.html",
    "summary": "",
    "date": "2026-11-26T16:02:24+09:00",
@@ -546,9 +641,35 @@
    ]
   },
   {
+   "id": "https://hino-town.site.ktaiwork.jp/?p=8494",
+   "title": "滋賀県内にノロウイルス食中毒注意報が発令されました",
+   "url": "https://hino-town.site.ktaiwork.jp/?p=8494",
+   "summary": "□住民生活情報 ■滋賀県内にノロウイルス食中毒注意報が発令されました。 ■【発令 &#8230; 続きを読む &#8594;",
+   "date": "2026-11-19T17:11:02+09:00",
+   "source_id": "hino-mail",
+   "source_name": "日野め〜る",
+   "source_short": "防災",
+   "category": "alert",
+   "tags": [
+    "alert"
+   ]
+  },
+  {
    "id": "http://hino-town.site.ktaiwork.jp/?p=8492",
    "title": "第6次日野町総合計画後期基本計画（素案）に対するご意見を募集します",
    "url": "http://hino-town.site.ktaiwork.jp/?p=8492",
+   "summary": "□住民生活情報 ■内容：日野町のまちづくりの指針となる第6次日野町総合計画の前半 &#8230; 続きを読む &#8594;",
+   "date": "2026-11-19T12:00:03+09:00",
+   "source_id": "hino-mail",
+   "source_name": "日野め〜る",
+   "source_short": "防災",
+   "category": "alert",
+   "tags": []
+  },
+  {
+   "id": "https://hino-town.site.ktaiwork.jp/?p=8492",
+   "title": "第6次日野町総合計画後期基本計画（素案）に対するご意見を募集します",
+   "url": "https://hino-town.site.ktaiwork.jp/?p=8492",
    "summary": "□住民生活情報 ■内容：日野町のまちづくりの指針となる第6次日野町総合計画の前半 &#8230; 続きを読む &#8594;",
    "date": "2026-11-19T12:00:03+09:00",
    "source_id": "hino-mail",
@@ -700,6 +821,18 @@
    "tags": []
   },
   {
+   "id": "https://hino-town.site.ktaiwork.jp/?p=8490",
+   "title": "12月4日の親子ぷれすて開催のお知らせ",
+   "url": "https://hino-town.site.ktaiwork.jp/?p=8490",
+   "summary": "■12月の親子ぷれすては、「お楽しみ！クリスマス」を開催します。 今年のサンタさ &#8230; 続きを読む &#8594;",
+   "date": "2026-11-13T09:00:02+09:00",
+   "source_id": "hino-mail",
+   "source_name": "日野め〜る",
+   "source_short": "防災",
+   "category": "alert",
+   "tags": []
+  },
+  {
    "id": "https://www.town.shiga-hino.lg.jp/0000009033.html",
    "title": "【声の広報】広報ひの11月号",
    "url": "https://www.town.shiga-hino.lg.jp/0000009033.html",
@@ -753,6 +886,18 @@
    "id": "http://hino-town.site.ktaiwork.jp/?p=8488",
    "title": "「蒲生家ゆかりの地を巡るデジタルスタンプラリー」を開催中",
    "url": "http://hino-town.site.ktaiwork.jp/?p=8488",
+   "summary": "□観光情報 ■日野町の公式アプリ（ぐるりん日野ナビ）でデジタルスタンプラリーを開 &#8230; 続きを読む &#8594;",
+   "date": "2026-11-11T09:00:04+09:00",
+   "source_id": "hino-mail",
+   "source_name": "日野め〜る",
+   "source_short": "防災",
+   "category": "alert",
+   "tags": []
+  },
+  {
+   "id": "https://hino-town.site.ktaiwork.jp/?p=8488",
+   "title": "「蒲生家ゆかりの地を巡るデジタルスタンプラリー」を開催中",
+   "url": "https://hino-town.site.ktaiwork.jp/?p=8488",
    "summary": "□観光情報 ■日野町の公式アプリ（ぐるりん日野ナビ）でデジタルスタンプラリーを開 &#8230; 続きを読む &#8594;",
    "date": "2026-11-11T09:00:04+09:00",
    "source_id": "hino-mail",
@@ -4310,9 +4455,9 @@
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZbFhQckp1Qm55QkpPOFVkZnpLanRQX09neEp2b3VGTUl3NjJmNDdYNWVsdnNIOTc5NkpCbko5d3N0QU9lZWVHRGtSOXQxMGNUZFdLeUJad0Iyb3FxRmc?oc=5",
-   "title": "滋賀県日野町の天気 - 日テレNEWS NNN",
+   "title": "滋賀県日野町の天気予報（きょう・あす・週間） - 日テレNEWS NNN",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZbFhQckp1Qm55QkpPOFVkZnpLanRQX09neEp2b3VGTUl3NjJmNDdYNWVsdnNIOTc5NkpCbko5d3N0QU9lZWVHRGtSOXQxMGNUZFdLeUJad0Iyb3FxRmc?oc=5",
-   "summary": "滋賀県日野町の天気&nbsp;&nbsp;日テレNEWS NNN",
+   "summary": "滋賀県日野町の天気予報（きょう・あす・週間）&nbsp;&nbsp;日テレNEWS NNN",
    "date": "2026-08-19T07:42:06+09:00",
    "source_id": "gnews",
    "source_name": "報道横断検索（Googleニュース）",
