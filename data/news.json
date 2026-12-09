@@ -1,7 +1,31 @@
 {
- "updated_at": "2026-12-09T14:23:58.307004+09:00",
+ "updated_at": "2026-12-10T08:57:47.056782+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56Y3ZVM1lfbUNfZXR6dHNoRFB5dnUwd1Zvb0kyajZnMHU5U1A4aW9XQ3RkVy1wV3lJSVpSMThWY3N4X2Z4NzVOeXhoZHpWaGQ2dGZaaUhlYWg?oc=5",
+   "title": "日野町の冬の名物 - 滋賀報知新聞",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56Y3ZVM1lfbUNfZXR6dHNoRFB5dnUwd1Zvb0kyajZnMHU5U1A4aW9XQ3RkVy1wV3lJSVpSMThWY3N4X2Z4NzVOeXhoZHpWaGQ2dGZaaUhlYWg?oc=5",
+   "summary": "日野町の冬の名物&nbsp;&nbsp;滋賀報知新聞",
+   "date": "2026-12-10T07:00:56+09:00",
+   "source_id": "gnews",
+   "source_name": "報道横断検索（Googleニュース）",
+   "source_short": "報道",
+   "category": "press",
+   "tags": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85VTVFSFVUWUxJQTFQSjVXVVpoSmEwVmwyNndBUFYydlRFanVUQ0Ffbklkei12bUdkQlVsX3NLU3lycW9KcjQ2dlFSeFhvVXVVdFlqUzFNR0I?oc=5",
+   "title": "滋賀県日野町議選の立候補説明会、日程決まる - 京都新聞デジタル",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85VTVFSFVUWUxJQTFQSjVXVVpoSmEwVmwyNndBUFYydlRFanVUQ0Ffbklkei12bUdkQlVsX3NLU3lycW9KcjQ2dlFSeFhvVXVVdFlqUzFNR0I?oc=5",
+   "summary": "滋賀県日野町議選の立候補説明会、日程決まる&nbsp;&nbsp;京都新聞デジタル",
+   "date": "2026-12-10T06:25:00+09:00",
+   "source_id": "gnews",
+   "source_name": "報道横断検索（Googleニュース）",
+   "source_short": "報道",
+   "category": "press",
+   "tags": []
+  },
   {
    "id": "https://hino-town.site.ktaiwork.jp/?p=8511",
    "title": "滋賀レイクス観戦ツアーを実施します",
