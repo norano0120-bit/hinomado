@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-09T06:14:56.155085+09:00",
+ "updated_at": "2026-12-09T14:23:58.307004+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "https://hino-town.site.ktaiwork.jp/?p=8511",
+   "title": "滋賀レイクス観戦ツアーを実施します",
+   "url": "https://hino-town.site.ktaiwork.jp/?p=8511",
+   "summary": "■10月11日に開催した第43回日野町スポーツ天国の日において、日野町とフレンド &#8230; 続きを読む &#8594;",
+   "date": "2026-12-09T09:00:02+09:00",
+   "source_id": "hino-mail",
+   "source_name": "日野め〜る",
+   "source_short": "防災",
+   "category": "alert",
+   "tags": []
+  },
   {
    "id": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9kU2YzT21tVjU4akJKc3NRMGQ0MHNJcFhqQkgtalN5VGpkTXd5Ny1GNUhZc0JBSE9jZmNPWDJHXzVoWFZ4djdFQXRGUmw?oc=5",
    "title": "インドネシアなど若手記者20人招へい―JICE 滋賀・日野町でホームステイも - Jakarta Nippo",
@@ -50,6 +62,18 @@
    "source_name": "日野め〜る",
    "source_short": "防災",
    "category": "alert",
+   "tags": []
+  },
+  {
+   "id": "https://www.town.shiga-hino.lg.jp/0000009103.html",
+   "title": "仕様書（令和8年12月23日分）",
+   "url": "https://www.town.shiga-hino.lg.jp/0000009103.html",
+   "summary": "",
+   "date": "2026-12-08T00:00:01+09:00",
+   "source_id": "town-news",
+   "source_name": "日野町 新着情報",
+   "source_short": "町",
+   "category": "town",
    "tags": []
   },
   {
@@ -384,9 +408,9 @@
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMM1NyWm1id0ZPamxhc2VXQ0h6aUVUQVRmeFJGZGdnU3lRZHRYd2dNS0JzSl8yZExEWVdKaTh4V2d2VmdOc3d6UGxETjFobXJBLXNBNTRXTmJYcmctdngw?oc=5",
-   "title": "滋賀 日野町事件で検察 弁護団に“証拠の目的外使用”留意促す | NHKニュース | 裁判、検察、再審制度見直し - NHKニュース",
+   "title": "滋賀 日野町事件で検察 弁護団に“証拠の目的外使用”留意促す - NHKニュース",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMM1NyWm1id0ZPamxhc2VXQ0h6aUVUQVRmeFJGZGdnU3lRZHRYd2dNS0JzSl8yZExEWVdKaTh4V2d2VmdOc3d6UGxETjFobXJBLXNBNTRXTmJYcmctdngw?oc=5",
-   "summary": "滋賀 日野町事件で検察 弁護団に“証拠の目的外使用”留意促す | NHKニュース | 裁判、検察、再審制度見直し&nbsp;&nbsp;NHKニュース",
+   "summary": "滋賀 日野町事件で検察 弁護団に“証拠の目的外使用”留意促す&nbsp;&nbsp;NHKニュース",
    "date": "2026-12-03T00:01:25+09:00",
    "source_id": "gnews",
    "source_name": "報道横断検索（Googleニュース）",
@@ -1879,6 +1903,18 @@
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5IUFV6V2Y5QW9rdDdweVdESVpPMHFsV0dVVmtUU2o2OU9WY3ExMmxoOERpaDdfNmI5RUh4ZTVoUDJVSjJMUnlMb1FRZw?oc=5",
    "summary": "「日野町事件」検察側が新たな証拠開示へ 捜査報告書や供述調書など57点、大津地裁で3者協議&nbsp;&nbsp;47NEWS",
    "date": "2026-10-15T17:35:00+09:00",
+   "source_id": "gnews",
+   "source_name": "報道横断検索（Googleニュース）",
+   "source_short": "報道",
+   "category": "press",
+   "tags": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51MWM2U2hYVUROb1Y4UlJtUDE0TUI0dG1fOGU3V1hiamVlc1M0bzRHaVJzdTRIWnYyNGFfUzg5MklEVWIwOTBQVUNIV3pwVFRnZWc?oc=5",
+   "title": "検察、５７点の新証拠開示へ 日野町事件の再審公判 - 山陽新聞",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51MWM2U2hYVUROb1Y4UlJtUDE0TUI0dG1fOGU3V1hiamVlc1M0bzRHaVJzdTRIWnYyNGFfUzg5MklEVWIwOTBQVUNIV3pwVFRnZWc?oc=5",
+   "summary": "検察、５７点の新証拠開示へ 日野町事件の再審公判&nbsp;&nbsp;山陽新聞",
+   "date": "2026-10-15T16:00:00+09:00",
    "source_id": "gnews",
    "source_name": "報道横断検索（Googleニュース）",
    "source_short": "報道",
@@ -4983,7 +5019,7 @@
   },
   {
    "id": "https://www.town.shiga-hino.lg.jp/0000008693.html",
-   "title": "入札予報(12月7日開札分）",
+   "title": "入札予報(12月23日開札分）",
    "url": "https://www.town.shiga-hino.lg.jp/0000008693.html",
    "summary": "",
    "date": "2026-07-30T09:00:00+09:00",
