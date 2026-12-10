@@ -1,7 +1,109 @@
 {
- "updated_at": "2026-12-10T08:57:47.056782+09:00",
+ "updated_at": "2026-12-10T18:16:40.984012+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "https://www.town.shiga-hino.lg.jp/0000009109.html",
+   "title": "マイナンバーカードの電子証明書更新の予約について",
+   "url": "https://www.town.shiga-hino.lg.jp/0000009109.html",
+   "summary": "",
+   "date": "2026-12-10T16:50:43+09:00",
+   "source_id": "town-news",
+   "source_name": "日野町 新着情報",
+   "source_short": "町",
+   "category": "town",
+   "tags": [
+    "kurashi"
+   ]
+  },
+  {
+   "id": "https://www.town.shiga-hino.lg.jp/0000009105.html",
+   "title": "事業承継個別相談会のご案内",
+   "url": "https://www.town.shiga-hino.lg.jp/0000009105.html",
+   "summary": "",
+   "date": "2026-12-10T15:59:43+09:00",
+   "source_id": "town-news",
+   "source_name": "日野町 新着情報",
+   "source_short": "町",
+   "category": "town",
+   "tags": []
+  },
+  {
+   "id": "https://hino-town.site.ktaiwork.jp/?p=8517",
+   "title": "滋賀県内にノロウイルス食中毒注意報が発令されました",
+   "url": "https://hino-town.site.ktaiwork.jp/?p=8517",
+   "summary": "□住民生活情報 ■滋賀県内にノロウイルス食中毒注意報が発令されました。 ■【発令 &#8230; 続きを読む &#8594;",
+   "date": "2026-12-10T14:22:33+09:00",
+   "source_id": "hino-mail",
+   "source_name": "日野め〜る",
+   "source_short": "防災",
+   "category": "alert",
+   "tags": [
+    "alert"
+   ]
+  },
+  {
+   "id": "https://www.town.shiga-hino.lg.jp/0000009107.html",
+   "title": "女性のつながりサポートしがミモザカフェが日野町で開催されます",
+   "url": "https://www.town.shiga-hino.lg.jp/0000009107.html",
+   "summary": "",
+   "date": "2026-12-10T14:16:09+09:00",
+   "source_id": "town-news",
+   "source_name": "日野町 新着情報",
+   "source_short": "町",
+   "category": "town",
+   "tags": []
+  },
+  {
+   "id": "https://hino-town.site.ktaiwork.jp/?p=8515",
+   "title": "【再送】滋賀レイクス観戦ツアーを実施します",
+   "url": "https://hino-town.site.ktaiwork.jp/?p=8515",
+   "summary": "■先日、送付した案内メールのURLに誤りがありましたので、改めて送付いたします。 &#8230; 続きを読む &#8594;",
+   "date": "2026-12-10T13:00:03+09:00",
+   "source_id": "hino-mail",
+   "source_name": "日野め〜る",
+   "source_short": "防災",
+   "category": "alert",
+   "tags": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yRXM2T2V6ZlFnYVROOFlkRnRZbHB6aGdDQmE5VXo1U29ydWlwMVR1MFNVMmpxdjRpNlYwbExoSXJGeVJvN0ZIN3E2eFBxRkFjZ1FkTHBObjUtOXBncWc?oc=5",
+   "title": "日野町の冬の名物 - 滋賀報知新聞",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yRXM2T2V6ZlFnYVROOFlkRnRZbHB6aGdDQmE5VXo1U29ydWlwMVR1MFNVMmpxdjRpNlYwbExoSXJGeVJvN0ZIN3E2eFBxRkFjZ1FkTHBObjUtOXBncWc?oc=5",
+   "summary": "日野町の冬の名物&nbsp;&nbsp;滋賀報知新聞",
+   "date": "2026-12-10T11:54:28+09:00",
+   "source_id": "gnews",
+   "source_name": "報道横断検索（Googleニュース）",
+   "source_short": "報道",
+   "category": "press",
+   "tags": []
+  },
+  {
+   "id": "https://hino-town.site.ktaiwork.jp/?p=8513",
+   "title": "【再送】『日野町議会12月定例会議における一般質問の発言予定日時』について",
+   "url": "https://hino-town.site.ktaiwork.jp/?p=8513",
+   "summary": "□議会情報 ■一般質問発言予定日時について ■11日（金曜日）午後から 【3名】 &#8230; 続きを読む &#8594;",
+   "date": "2026-12-10T09:00:03+09:00",
+   "source_id": "hino-mail",
+   "source_name": "日野め〜る",
+   "source_short": "防災",
+   "category": "alert",
+   "tags": []
+  },
+  {
+   "id": "https://www.town.shiga-hino.lg.jp/0000009106.html",
+   "title": "【令和9年4月1日採用】令和8年度日野町職員上級採用情報【行政（三次募集）／心理士／土木・建築】",
+   "url": "https://www.town.shiga-hino.lg.jp/0000009106.html",
+   "summary": "",
+   "date": "2026-12-10T09:00:00+09:00",
+   "source_id": "town-news",
+   "source_name": "日野町 新着情報",
+   "source_short": "町",
+   "category": "town",
+   "tags": [
+    "business"
+   ]
+  },
   {
    "id": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56Y3ZVM1lfbUNfZXR6dHNoRFB5dnUwd1Zvb0kyajZnMHU5U1A4aW9XQ3RkVy1wV3lJSVpSMThWY3N4X2Z4NzVOeXhoZHpWaGQ2dGZaaUhlYWg?oc=5",
    "title": "日野町の冬の名物 - 滋賀報知新聞",
