@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T18:25:12.284067+09:00",
+ "updated_at": "2026-12-15T15:22:43.121786+09:00",
  "errors": [],
  "items": [
   {
@@ -27,6 +27,18 @@
    "tags": [
     "senior"
    ]
+  },
+  {
+   "id": "https://www.town.shiga-hino.lg.jp/0000009074.html",
+   "title": "【声の広報】広報ひの12月号",
+   "url": "https://www.town.shiga-hino.lg.jp/0000009074.html",
+   "summary": "広報ひのを音声でお聞きいただけます。",
+   "date": "2026-12-14T00:00:01+09:00",
+   "source_id": "town-news",
+   "source_name": "日野町 新着情報",
+   "source_short": "町",
+   "category": "town",
+   "tags": []
   },
   {
    "id": "https://hino-town.site.ktaiwork.jp/?p=8519",
