@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T04:22:33.181626+09:00",
+ "updated_at": "2026-12-17T10:44:13.299555+09:00",
  "errors": [],
  "items": [
   {
@@ -1394,6 +1394,18 @@
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55Y2ZRRGNocjZkTUd0U0NKYURkYnA4cHl5Y0tXclh0Tm9nN0d5UVdObWxUYTd3eEJ4dDNOMDBMVFFiX3hBRE5lX00xbU9IeFNLMWpiR0ZnbnlETjBjVXBB?oc=5",
    "summary": "滋賀 日野町事件 再審に向けて証拠開示めぐる協議続く&nbsp;&nbsp;NHKニュース",
    "date": "2026-11-05T18:34:12+09:00",
+   "source_id": "gnews",
+   "source_name": "報道横断検索（Googleニュース）",
+   "source_short": "報道",
+   "category": "press",
+   "tags": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93UGZQdG9GNHlHVlYwdENwenVFb2RKOTd0Zmk4Rkh4UEtOZi1LMFpoZnRKcTlpaERpZk1JN0hUelJVTUQtdEpicnhGTjdlamxJOTgtb19iU1QtaGY3ZEY2NmxhU1RiNHZ1?oc=5",
+   "title": "「不存在」とされていた証拠が半数 日野町事件で57点追加開示 - 毎日新聞",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93UGZQdG9GNHlHVlYwdENwenVFb2RKOTd0Zmk4Rkh4UEtOZi1LMFpoZnRKcTlpaERpZk1JN0hUelJVTUQtdEpicnhGTjdlamxJOTgtb19iU1QtaGY3ZEY2NmxhU1RiNHZ1?oc=5",
+   "summary": "「不存在」とされていた証拠が半数 日野町事件で57点追加開示&nbsp;&nbsp;毎日新聞",
+   "date": "2026-11-05T17:00:00+09:00",
    "source_id": "gnews",
    "source_name": "報道横断検索（Googleニュース）",
    "source_short": "報道",
