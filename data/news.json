@@ -1,7 +1,31 @@
 {
- "updated_at": "2026-12-18T09:19:15.971290+09:00",
+ "updated_at": "2026-12-19T00:40:24.268372+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "https://hinogurashi.net/info_hinozine025/",
+   "title": "ヒノジン.025 小森慶一さんの記事を公開しました！",
+   "url": "https://hinogurashi.net/info_hinozine025/",
+   "summary": "第25回は、「ティールームレインボー」店主の小森慶一さんです。ぜひご一読ください。 日野町公式note",
+   "date": "2026-12-18T15:59:36+09:00",
+   "source_id": "hinogurashi",
+   "source_name": "ひの暮らし",
+   "source_short": "暮らし",
+   "category": "life",
+   "tags": []
+  },
+  {
+   "id": "https://www.town.shiga-hino.lg.jp/0000008032.html",
+   "title": "「ひのっこ大会」（日野町青少年意見発表大会）を開催しました",
+   "url": "https://www.town.shiga-hino.lg.jp/0000008032.html",
+   "summary": "",
+   "date": "2026-12-18T14:19:27+09:00",
+   "source_id": "town-news",
+   "source_name": "日野町 新着情報",
+   "source_short": "町",
+   "category": "town",
+   "tags": []
+  },
   {
    "id": "https://hino-town.site.ktaiwork.jp/?p=8523",
    "title": "サルの出没に注意してください",
@@ -8416,18 +8440,6 @@
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kUDdSMndNR2xBSVRZSFluUERhcWI5SHFXcXRoM2M2aVVfNDZZVW1LbjZxYTU2MG9LMHItblp1dVh3TmVlZVF4eE1qaFdkQmdvOExYQQ?oc=5",
    "summary": "日野町の気圧予報&nbsp;&nbsp;tenki.jp",
    "date": "2025-12-06T22:02:18+09:00",
-   "source_id": "gnews",
-   "source_name": "報道横断検索（Googleニュース）",
-   "source_short": "報道",
-   "category": "press",
-   "tags": []
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82NU9SdmdiMDFNcElFMDUyTzZjbU53TExHaGpNanZIc0xQaUZ4dUtPSXNZOHNSd3V0UEN4Q0ZKdGNUTDZjUElZMVFQS0d5eEFtZVljSjQ4clYwMVhCVWp3?oc=5",
-   "title": "滋賀県日野町の雷レーダー - ウェザーニュース",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82NU9SdmdiMDFNcElFMDUyTzZjbU53TExHaGpNanZIc0xQaUZ4dUtPSXNZOHNSd3V0UEN4Q0ZKdGNUTDZjUElZMVFQS0d5eEFtZVljSjQ4clYwMVhCVWp3?oc=5",
-   "summary": "滋賀県日野町の雷レーダー&nbsp;&nbsp;ウェザーニュース",
-   "date": "2025-11-13T20:15:12+09:00",
    "source_id": "gnews",
    "source_name": "報道横断検索（Googleニュース）",
    "source_short": "報道",
