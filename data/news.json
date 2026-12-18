@@ -1,7 +1,34 @@
 {
- "updated_at": "2026-12-18T00:41:35.996974+09:00",
+ "updated_at": "2026-12-18T09:19:15.971290+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "https://hino-town.site.ktaiwork.jp/?p=8523",
+   "title": "サルの出没に注意してください",
+   "url": "https://hino-town.site.ktaiwork.jp/?p=8523",
+   "summary": "□住民生活情報 ■日野町各地でサルが出没しています。 ■サルと遭遇したら不用意に &#8230; 続きを読む &#8594;",
+   "date": "2026-12-18T09:00:05+09:00",
+   "source_id": "hino-mail",
+   "source_name": "日野め〜る",
+   "source_short": "防災",
+   "category": "alert",
+   "tags": []
+  },
+  {
+   "id": "https://hino-town.site.ktaiwork.jp/?p=8521",
+   "title": "日野町介護に関する入門的研修のご案内",
+   "url": "https://hino-town.site.ktaiwork.jp/?p=8521",
+   "summary": "□住民生活情報 ■日野町介護に関する入門的研修開催のご案内 ■内容：入門講座【4 &#8230; 続きを読む &#8594;",
+   "date": "2026-12-18T09:00:03+09:00",
+   "source_id": "hino-mail",
+   "source_name": "日野め〜る",
+   "source_short": "防災",
+   "category": "alert",
+   "tags": [
+    "event",
+    "senior"
+   ]
+  },
   {
    "id": "https://hino-kanko.jp/pickup/7804/",
    "title": "企画展「近江商人 ～江戸以来の歴史と伝統をひもとく～ あきんどセミナー in 松阪」を開催します",
@@ -60,6 +87,18 @@
    "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVHlwdVgyVEJnbV9BUE1Jb1R4aWlUckpyQTF4RGtJdWNsSzdqSzdUMWJjQWx3VUczM3RmSS13ZmdPVnN4YS1YZHo5blYwVDMtOF9ScmJ3dzhEbHcwdjExVHI0emVqX0VXdkR3Vjd4RUpwSG82eDBLWlBjSjhSbGFEOWRUNldrSUxuRWUtMDZpM055YlM3bFN3TW1kVWdBelBvR1HSAaIBQVVfeXFMTVR5cHVYMlRCZ21fQVBNSW9UeGlpVHJKckExeERrSXVjbEs3aks3VDFiY0Fsd1VHMzN0Zkktd2ZnT1ZzeGEtWGR6OW5WMFQzLThfUnJid3c4RGx3MHYxMVRyNHplal9FV3ZEd1Y3eEVKcEhvNngwS1pQY0o4UmxhRDlkVDZXa0lMbkVlLTA2aTNOeWJTN2xTd01tZFVnQXpQb0dR?oc=5",
    "title": "（滋賀）日野町小井口で投石類似行為 １１月２４日 - ｄメニューニュース",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVHlwdVgyVEJnbV9BUE1Jb1R4aWlUckpyQTF4RGtJdWNsSzdqSzdUMWJjQWx3VUczM3RmSS13ZmdPVnN4YS1YZHo5blYwVDMtOF9ScmJ3dzhEbHcwdjExVHI0emVqX0VXdkR3Vjd4RUpwSG82eDBLWlBjSjhSbGFEOWRUNldrSUxuRWUtMDZpM055YlM3bFN3TW1kVWdBelBvR1HSAaIBQVVfeXFMTVR5cHVYMlRCZ21fQVBNSW9UeGlpVHJKckExeERrSXVjbEs3aks3VDFiY0Fsd1VHMzN0Zkktd2ZnT1ZzeGEtWGR6OW5WMFQzLThfUnJid3c4RGx3MHYxMVRyNHplal9FV3ZEd1Y3eEVKcEhvNngwS1pQY0o4UmxhRDlkVDZXa0lMbkVlLTA2aTNOeWJTN2xTd01tZFVnQXpQb0dR?oc=5",
+   "summary": "（滋賀）日野町小井口で投石類似行為 １１月２４日&nbsp;&nbsp;ｄメニューニュース",
+   "date": "2026-12-15T16:27:00+09:00",
+   "source_id": "gnews",
+   "source_name": "報道横断検索（Googleニュース）",
+   "source_short": "報道",
+   "category": "press",
+   "tags": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUTZiazJXWERJUjVELTdwMVZDTW9SZnk4M2ZFTkxELTNJMGNIa3ZydlF0bXppOWJ4NnpKM011Q1VUVjktNklNOXY4aTZvZ3UtcmpyanB0ak9wdWVRTHJGaHhVQzdHcGVnaVdzdlhQUkRhd3ZiREtjeDdkdENCVTAyOWhnazRoaVVHemdvblJiR3gzbFBCNXUyVExUMznSAaIBQVVfeXFMTVR5cHVYMlRCZ21fQVBNSW9UeGlpVHJKckExeERrSXVjbEs3aks3VDFiY0Fsd1VHMzN0Zkktd2ZnT1ZzeGEtWGR6OW5WMFQzLThfUnJid3c4RGx3MHYxMVRyNHplal9FV3ZEd1Y3eEVKcEhvNngwS1pQY0o4UmxhRDlkVDZXa0lMbkVlLTA2aTNOeWJTN2xTd01tZFVnQXpQb0dR?oc=5",
+   "title": "（滋賀）日野町小井口で投石類似行為 １１月２４日 - ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUTZiazJXWERJUjVELTdwMVZDTW9SZnk4M2ZFTkxELTNJMGNIa3ZydlF0bXppOWJ4NnpKM011Q1VUVjktNklNOXY4aTZvZ3UtcmpyanB0ak9wdWVRTHJGaHhVQzdHcGVnaVdzdlhQUkRhd3ZiREtjeDdkdENCVTAyOWhnazRoaVVHemdvblJiR3gzbFBCNXUyVExUMznSAaIBQVVfeXFMTVR5cHVYMlRCZ21fQVBNSW9UeGlpVHJKckExeERrSXVjbEs3aks3VDFiY0Fsd1VHMzN0Zkktd2ZnT1ZzeGEtWGR6OW5WMFQzLThfUnJid3c4RGx3MHYxMVRyNHplal9FV3ZEd1Y3eEVKcEhvNngwS1pQY0o4UmxhRDlkVDZXa0lMbkVlLTA2aTNOeWJTN2xTd01tZFVnQXpQb0dR?oc=5",
    "summary": "（滋賀）日野町小井口で投石類似行為 １１月２４日&nbsp;&nbsp;ｄメニューニュース",
    "date": "2026-12-15T16:27:00+09:00",
    "source_id": "gnews",
