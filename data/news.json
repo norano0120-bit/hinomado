@@ -1,6 +1,11 @@
 {
- "updated_at": "2026-12-21T00:09:41.547379+09:00",
- "errors": [],
+ "updated_at": "2026-12-21T09:17:04.944879+09:00",
+ "errors": [
+  {
+   "source": "報道横断検索（Googleニュース）",
+   "message": "解析に失敗しました: <unknown>:2:252: not well-formed (invalid token)"
+  }
+ ],
  "items": [
   {
    "id": "https://hinogurashi.net/info_hinozine025/",
