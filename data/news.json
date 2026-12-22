@@ -1,7 +1,45 @@
 {
- "updated_at": "2026-12-22T11:35:54.594982+09:00",
+ "updated_at": "2026-12-23T01:33:57.753944+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "https://www.town.shiga-hino.lg.jp/0000009127.html",
+   "title": "「SHIGAみらいトーク in 日野町」の参加者を募集します！",
+   "url": "https://www.town.shiga-hino.lg.jp/0000009127.html",
+   "summary": "",
+   "date": "2026-12-22T16:46:56+09:00",
+   "source_id": "town-news",
+   "source_name": "日野町 新着情報",
+   "source_short": "町",
+   "category": "town",
+   "tags": []
+  },
+  {
+   "id": "https://www.town.shiga-hino.lg.jp/0000009126.html",
+   "title": "認定エッセンシャルサービス制度について",
+   "url": "https://www.town.shiga-hino.lg.jp/0000009126.html",
+   "summary": "経済産業省の認定エッセンシャルサービス制度について",
+   "date": "2026-12-22T16:43:51+09:00",
+   "source_id": "town-news",
+   "source_name": "日野町 新着情報",
+   "source_short": "町",
+   "category": "town",
+   "tags": []
+  },
+  {
+   "id": "https://www.town.shiga-hino.lg.jp/0000009049.html",
+   "title": "令和9年度競争入札参加資格審査申請(中間年申請)の受付について",
+   "url": "https://www.town.shiga-hino.lg.jp/0000009049.html",
+   "summary": "",
+   "date": "2026-12-22T16:43:20+09:00",
+   "source_id": "town-news",
+   "source_name": "日野町 新着情報",
+   "source_short": "町",
+   "category": "town",
+   "tags": [
+    "business"
+   ]
+  },
   {
    "id": "https://hino-town.site.ktaiwork.jp/?p=8525",
    "title": "年末年始のマイナンバーカードを利用したコンビニ交付サービスの一時停止について",
