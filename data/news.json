@@ -1,7 +1,33 @@
 {
- "updated_at": "2026-12-23T10:09:17.113205+09:00",
+ "updated_at": "2026-12-24T01:25:10.654946+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "https://www.town.shiga-hino.lg.jp/0000009108.html",
+   "title": "日野町で婚活イベント「ツバメna婚活パーティーvol.3」が開催されます！（恋するフラミンゴ事務局主催）",
+   "url": "https://www.town.shiga-hino.lg.jp/0000009108.html",
+   "summary": "",
+   "date": "2026-12-23T17:05:26+09:00",
+   "source_id": "town-news",
+   "source_name": "日野町 新着情報",
+   "source_short": "町",
+   "category": "town",
+   "tags": [
+    "event"
+   ]
+  },
+  {
+   "id": "https://www.town.shiga-hino.lg.jp/0000009118.html",
+   "title": "「日野の女性を応援する交流会」開催のお知らせ",
+   "url": "https://www.town.shiga-hino.lg.jp/0000009118.html",
+   "summary": "",
+   "date": "2026-12-23T14:13:30+09:00",
+   "source_id": "town-news",
+   "source_name": "日野町 新着情報",
+   "source_short": "町",
+   "category": "town",
+   "tags": []
+  },
   {
    "id": "https://www.town.shiga-hino.lg.jp/0000009127.html",
    "title": "「SHIGAみらいトーク in 日野町」の参加者を募集します！",
