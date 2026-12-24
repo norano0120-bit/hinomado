@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-24T10:15:05.716891+09:00",
+ "updated_at": "2026-12-25T01:14:03.454863+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "https://www.town.shiga-hino.lg.jp/0000009130.html",
+   "title": "令和9年度予算編成方針",
+   "url": "https://www.town.shiga-hino.lg.jp/0000009130.html",
+   "summary": "",
+   "date": "2026-12-24T14:21:45+09:00",
+   "source_id": "town-news",
+   "source_name": "日野町 新着情報",
+   "source_short": "町",
+   "category": "town",
+   "tags": []
+  },
   {
    "id": "https://www.town.shiga-hino.lg.jp/0000009108.html",
    "title": "日野町で婚活イベント「ツバメna婚活パーティーvol.3」が開催されます！（恋するフラミンゴ事務局主催）",
@@ -259,6 +271,18 @@
    "source_name": "日野町 新着情報",
    "source_short": "町",
    "category": "town",
+   "tags": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hVlJPVWoyS0x2VmxRS1dyZWk5YTZkQ25haWRZbU5hQTRoeUt2WEsxTF9zVDRPUnpDMWVnMVk4aHpTUnN2TnBzMktBM25ycXRRYnF1SGt3?oc=5",
+   "title": "1/25・2/5｜近江八幡市・東近江市・竜王町・日野町・野洲市にお住まいの方を無料招待 - 滋賀レイクス",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hVlJPVWoyS0x2VmxRS1dyZWk5YTZkQ25haWRZbU5hQTRoeUt2WEsxTF9zVDRPUnpDMWVnMVk4aHpTUnN2TnBzMktBM25ycXRRYnF1SGt3?oc=5",
+   "summary": "1/25・2/5｜近江八幡市・東近江市・竜王町・日野町・野洲市にお住まいの方を無料招待&nbsp;&nbsp;滋賀レイクス",
+   "date": "2026-12-11T17:00:00+09:00",
+   "source_id": "gnews",
+   "source_name": "報道横断検索（Googleニュース）",
+   "source_short": "報道",
+   "category": "press",
    "tags": []
   },
   {
