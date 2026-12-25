@@ -1,7 +1,59 @@
 {
- "updated_at": "2026-12-25T10:09:51.955769+09:00",
+ "updated_at": "2026-12-26T01:22:46.741970+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "https://hino-town.site.ktaiwork.jp/?p=8528",
+   "title": "寒波による水道管の凍結にご注意ください",
+   "url": "https://hino-town.site.ktaiwork.jp/?p=8528",
+   "summary": "□防災・防犯情報 ■26日(土)から年末年始にかけて強い寒波が続く予想がされてい &#8230; 続きを読む &#8594;",
+   "date": "2026-12-25T16:18:34+09:00",
+   "source_id": "hino-mail",
+   "source_name": "日野め〜る",
+   "source_short": "防災",
+   "category": "alert",
+   "tags": [
+    "kurashi"
+   ]
+  },
+  {
+   "id": "https://www.town.shiga-hino.lg.jp/0000009117.html",
+   "title": "第2期日野町観光ビジョン（案）に対するご意見を募集します",
+   "url": "https://www.town.shiga-hino.lg.jp/0000009117.html",
+   "summary": "",
+   "date": "2026-12-25T16:00:00+09:00",
+   "source_id": "town-news",
+   "source_name": "日野町 新着情報",
+   "source_short": "町",
+   "category": "town",
+   "tags": []
+  },
+  {
+   "id": "https://www.town.shiga-hino.lg.jp/0000009129.html",
+   "title": "令和8年度ふれあい学習会を開催します",
+   "url": "https://www.town.shiga-hino.lg.jp/0000009129.html",
+   "summary": "■1月30日（土曜日）に令和8年度人権啓発推進事業「ふれあい学習会」を開催します。 ■一人ひとりが大切にされる「人権と福祉のまちづくり」をめざし、基本的人権の正しい理解と認識を深めるため、毎年度開催しています。 ■日時：令和9年1月30日（土曜日）13時30分から（開場：13時00分） ■会場：町民会館わたむきホール虹",
+   "date": "2026-12-25T15:27:05+09:00",
+   "source_id": "town-news",
+   "source_name": "日野町 新着情報",
+   "source_short": "町",
+   "category": "town",
+   "tags": []
+  },
+  {
+   "id": "https://www.town.shiga-hino.lg.jp/0000009124.html",
+   "title": "1月22日の親子ぷれすて開催のお知らせ",
+   "url": "https://www.town.shiga-hino.lg.jp/0000009124.html",
+   "summary": "■1月の親子ぷれすては、「節分を楽しもう！」を開催します。 かわいい工作や豆まき遊びもあります。 本日より申込み受付しますので、ぜひご参加ください。 ■とき…1月22日（金曜日）10時から11時30分 ■場所…保健センター ■申込み…1月4日（月曜日）から ■対象…日野町内未就園の子どもと保護者 ■定員…20組程度 ■",
+   "date": "2026-12-25T15:25:40+09:00",
+   "source_id": "town-topics",
+   "source_name": "日野町 募集情報",
+   "source_short": "募集",
+   "category": "town",
+   "tags": [
+    "kosodate"
+   ]
+  },
   {
    "id": "https://www.town.shiga-hino.lg.jp/0000009128.html",
    "title": "日野町公共ライドシェア実証実験の料金変更について（お知らせ）",
