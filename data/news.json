@@ -1,7 +1,67 @@
 {
- "updated_at": "2026-12-25T01:14:03.454863+09:00",
+ "updated_at": "2026-12-25T10:09:51.955769+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "https://www.town.shiga-hino.lg.jp/0000009128.html",
+   "title": "日野町公共ライドシェア実証実験の料金変更について（お知らせ）",
+   "url": "https://www.town.shiga-hino.lg.jp/0000009128.html",
+   "summary": "",
+   "date": "2026-12-25T09:05:53+09:00",
+   "source_id": "town-news",
+   "source_name": "日野町 新着情報",
+   "source_short": "町",
+   "category": "town",
+   "tags": []
+  },
+  {
+   "id": "https://www.town.shiga-hino.lg.jp/0000004471.html",
+   "title": "用途地域について（都市計画図縦覧可）",
+   "url": "https://www.town.shiga-hino.lg.jp/0000004471.html",
+   "summary": "",
+   "date": "2026-12-25T09:00:02+09:00",
+   "source_id": "town-news",
+   "source_name": "日野町 新着情報",
+   "source_short": "町",
+   "category": "town",
+   "tags": []
+  },
+  {
+   "id": "https://www.town.shiga-hino.lg.jp/0000004432.html",
+   "title": "市街化調整区域における地区計画制度について（令和8年12月全部改正）",
+   "url": "https://www.town.shiga-hino.lg.jp/0000004432.html",
+   "summary": "",
+   "date": "2026-12-25T09:00:02+09:00",
+   "source_id": "town-news",
+   "source_name": "日野町 新着情報",
+   "source_short": "町",
+   "category": "town",
+   "tags": []
+  },
+  {
+   "id": "https://www.town.shiga-hino.lg.jp/0000009078.html",
+   "title": "近江八幡八日市都市計画の変更（決定）について（令和8年12月25日）",
+   "url": "https://www.town.shiga-hino.lg.jp/0000009078.html",
+   "summary": "",
+   "date": "2026-12-25T09:00:00+09:00",
+   "source_id": "town-news",
+   "source_name": "日野町 新着情報",
+   "source_short": "町",
+   "category": "town",
+   "tags": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VRDA2ZjRPTTQ4SUNkTjluWVhWc1pTRno3UjhmWndMemJDQ1JrRGZ0REJKbl9BanlnX0hJOEZqdFF4VmpCNjBFZ0RYbnNjLXJWWU1lSmF0aXI?oc=5",
+   "title": "「人の弱みにつけ込んだ捜査許せない」 日野町事件・湖東病院患者死亡 冤罪事件救済に21年取り組んだ男性 - 京都新聞デジタル",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VRDA2ZjRPTTQ4SUNkTjluWVhWc1pTRno3UjhmWndMemJDQ1JrRGZ0REJKbl9BanlnX0hJOEZqdFF4VmpCNjBFZ0RYbnNjLXJWWU1lSmF0aXI?oc=5",
+   "summary": "「人の弱みにつけ込んだ捜査許せない」 日野町事件・湖東病院患者死亡 冤罪事件救済に21年取り組んだ男性&nbsp;&nbsp;京都新聞デジタル",
+   "date": "2026-12-25T05:00:00+09:00",
+   "source_id": "gnews",
+   "source_name": "報道横断検索（Googleニュース）",
+   "source_short": "報道",
+   "category": "press",
+   "tags": []
+  },
   {
    "id": "https://www.town.shiga-hino.lg.jp/0000009130.html",
    "title": "令和9年度予算編成方針",
