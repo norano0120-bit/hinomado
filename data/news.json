@@ -1,7 +1,79 @@
 {
- "updated_at": "2026-12-28T09:46:53.669909+09:00",
+ "updated_at": "2026-12-29T04:54:09.406632+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kSnEzWEw4NlBXcjNLNkc4Yng1WllXbUZ1YVp0QndWeFk0c3RscFYxNXEzY29Nd00xYkNYbEdXRGh4WFV5ZUdVeld0QXJiQkNfMFJBT3FkWXQ?oc=5",
+   "title": "【速報】滋賀県日野町、565人分の個人情報漏えいか アプリ利用者の氏名や電話番号など - 京都新聞デジタル",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kSnEzWEw4NlBXcjNLNkc4Yng1WllXbUZ1YVp0QndWeFk0c3RscFYxNXEzY29Nd00xYkNYbEdXRGh4WFV5ZUdVeld0QXJiQkNfMFJBT3FkWXQ?oc=5",
+   "summary": "【速報】滋賀県日野町、565人分の個人情報漏えいか アプリ利用者の氏名や電話番号など&nbsp;&nbsp;京都新聞デジタル",
+   "date": "2026-12-28T18:19:00+09:00",
+   "source_id": "gnews",
+   "source_name": "報道横断検索（Googleニュース）",
+   "source_short": "報道",
+   "category": "press",
+   "tags": []
+  },
+  {
+   "id": "https://www.town.shiga-hino.lg.jp/0000009138.html",
+   "title": "【重要】町内周遊促進アプリ「ぐるりん日野ナビ」における個人情報漏洩の可能性について",
+   "url": "https://www.town.shiga-hino.lg.jp/0000009138.html",
+   "summary": "",
+   "date": "2026-12-28T17:51:38+09:00",
+   "source_id": "town-news",
+   "source_name": "日野町 新着情報",
+   "source_short": "町",
+   "category": "town",
+   "tags": []
+  },
+  {
+   "id": "https://www.town.shiga-hino.lg.jp/0000009137.html",
+   "title": "引越しワンストップサービスの障害発生に伴う利用停止について",
+   "url": "https://www.town.shiga-hino.lg.jp/0000009137.html",
+   "summary": "",
+   "date": "2026-12-28T17:06:17+09:00",
+   "source_id": "town-news",
+   "source_name": "日野町 新着情報",
+   "source_short": "町",
+   "category": "town",
+   "tags": []
+  },
+  {
+   "id": "https://www.town.shiga-hino.lg.jp/0000005963.html",
+   "title": "日野町申告相談実施状況（2月16日（火曜日）から稼働します）",
+   "url": "https://www.town.shiga-hino.lg.jp/0000005963.html",
+   "summary": "",
+   "date": "2026-12-28T15:00:00+09:00",
+   "source_id": "town-news",
+   "source_name": "日野町 新着情報",
+   "source_short": "町",
+   "category": "town",
+   "tags": []
+  },
+  {
+   "id": "https://www.town.shiga-hino.lg.jp/0000009134.html",
+   "title": "仕様書（令和9年1月18日分）",
+   "url": "https://www.town.shiga-hino.lg.jp/0000009134.html",
+   "summary": "",
+   "date": "2026-12-28T11:42:45+09:00",
+   "source_id": "town-news",
+   "source_name": "日野町 新着情報",
+   "source_short": "町",
+   "category": "town",
+   "tags": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKc0pZY2FHMm9lNnBVaW91a0Z4WlQ5dkZjdUZlbVZQSi0ya0FBeVNMQ3ZFTUlrVGtNaWxVLW5oTG0zZXJEOVhWVFdlQ1d0Q2tHQ3lnbQ?oc=5",
+   "title": "日野町事件、全証拠開かれてこそ 亡き父の「完全無罪」へ遺志継ぐ - 中日新聞Web",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKc0pZY2FHMm9lNnBVaW91a0Z4WlQ5dkZjdUZlbVZQSi0ya0FBeVNMQ3ZFTUlrVGtNaWxVLW5oTG0zZXJEOVhWVFdlQ1d0Q2tHQ3lnbQ?oc=5",
+   "summary": "日野町事件、全証拠開かれてこそ 亡き父の「完全無罪」へ遺志継ぐ&nbsp;&nbsp;中日新聞Web",
+   "date": "2026-12-28T11:10:00+09:00",
+   "source_id": "gnews",
+   "source_name": "報道横断検索（Googleニュース）",
+   "source_short": "報道",
+   "category": "press",
+   "tags": []
+  },
   {
    "id": "https://hino-town.site.ktaiwork.jp/?p=8528",
    "title": "寒波による水道管の凍結にご注意ください",
@@ -5602,7 +5674,7 @@
   },
   {
    "id": "https://www.town.shiga-hino.lg.jp/0000008693.html",
-   "title": "入札予報(12月23日開札分）",
+   "title": "入札予報(1月18日開札分）",
    "url": "https://www.town.shiga-hino.lg.jp/0000008693.html",
    "summary": "",
    "date": "2026-07-30T09:00:00+09:00",
@@ -7196,6 +7268,18 @@
    "tags": [
     "kurashi"
    ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nZjFaUnBjUVlFel84cjhkM19nMTRVS0pkODJhT2VnVFE0c3pDUW96R1RUazJMd1lOaXZyZl9XLUpmM1J6UkJhTGFFQjE1YkFBZ2NJUHFwQmQ?oc=5",
+   "title": "県初！日野町で開始 地方創生伴走支援制度 - 滋賀報知新聞",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nZjFaUnBjUVlFel84cjhkM19nMTRVS0pkODJhT2VnVFE0c3pDUW96R1RUazJMd1lOaXZyZl9XLUpmM1J6UkJhTGFFQjE1YkFBZ2NJUHFwQmQ?oc=5",
+   "summary": "県初！日野町で開始 地方創生伴走支援制度&nbsp;&nbsp;滋賀報知新聞",
+   "date": "2026-06-12T16:00:00+09:00",
+   "source_id": "gnews",
+   "source_name": "報道横断検索（Googleニュース）",
+   "source_short": "報道",
+   "category": "press",
+   "tags": []
   },
   {
    "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04dENUQW5WY2NwQ3Z5eFJlcDNHTW5OdTFKQ3haemptTHNjZ3ExMURGZWRZT09Na00yRWlnWFItMUk3UHNnQnlmNWhpRG9qQ3NqOGVvWEo4dGRzSktpWm4tYXRkYW5PQ3Fzd0lBaGlR?oc=5",
