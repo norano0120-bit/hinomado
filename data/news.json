@@ -1,12 +1,24 @@
 {
- "updated_at": "2026-12-29T04:54:09.406632+09:00",
+ "updated_at": "2026-12-29T12:31:59.255096+09:00",
  "errors": [],
  "items": [
   {
+   "id": "https://hino-town.site.ktaiwork.jp/?p=8530",
+   "title": "町営バスの運行に関するお詫びとお知らせ",
+   "url": "https://hino-town.site.ktaiwork.jp/?p=8530",
+   "summary": "■本日の町営バスの運行につきまして、定刻通りに運行されない事案が発生いたしました &#8230; 続きを読む &#8594;",
+   "date": "2026-12-29T12:08:04+09:00",
+   "source_id": "hino-mail",
+   "source_name": "日野め〜る",
+   "source_short": "防災",
+   "category": "alert",
+   "tags": []
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kSnEzWEw4NlBXcjNLNkc4Yng1WllXbUZ1YVp0QndWeFk0c3RscFYxNXEzY29Nd00xYkNYbEdXRGh4WFV5ZUdVeld0QXJiQkNfMFJBT3FkWXQ?oc=5",
-   "title": "【速報】滋賀県日野町、565人分の個人情報漏えいか アプリ利用者の氏名や電話番号など - 京都新聞デジタル",
+   "title": "滋賀県日野町、565人分の個人情報漏えいか アプリ利用者の氏名や電話番号など - 京都新聞デジタル",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kSnEzWEw4NlBXcjNLNkc4Yng1WllXbUZ1YVp0QndWeFk0c3RscFYxNXEzY29Nd00xYkNYbEdXRGh4WFV5ZUdVeld0QXJiQkNfMFJBT3FkWXQ?oc=5",
-   "summary": "【速報】滋賀県日野町、565人分の個人情報漏えいか アプリ利用者の氏名や電話番号など&nbsp;&nbsp;京都新聞デジタル",
+   "summary": "滋賀県日野町、565人分の個人情報漏えいか アプリ利用者の氏名や電話番号など&nbsp;&nbsp;京都新聞デジタル",
    "date": "2026-12-28T18:19:00+09:00",
    "source_id": "gnews",
    "source_name": "報道横断検索（Googleニュース）",
