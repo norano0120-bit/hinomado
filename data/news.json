@@ -1,7 +1,31 @@
 {
- "updated_at": "2026-12-31T10:33:08.596132+09:00",
+ "updated_at": "2027-01-01T02:02:57.627549+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "https://www.town.shiga-hino.lg.jp/0000009120.html",
+   "title": "「広報ひの」1月号(No.798)を掲載しました",
+   "url": "https://www.town.shiga-hino.lg.jp/0000009120.html",
+   "summary": "",
+   "date": "2027-01-01T00:00:01+09:00",
+   "source_id": "town-news",
+   "source_name": "日野町 新着情報",
+   "source_short": "町",
+   "category": "town",
+   "tags": []
+  },
+  {
+   "id": "https://www.town.shiga-hino.lg.jp/0000007689.html",
+   "title": "あなたも「健康推進員」になりませんか？",
+   "url": "https://www.town.shiga-hino.lg.jp/0000007689.html",
+   "summary": "",
+   "date": "2027-01-01T00:00:01+09:00",
+   "source_id": "town-topics",
+   "source_name": "日野町 募集情報",
+   "source_short": "募集",
+   "category": "town",
+   "tags": []
+  },
   {
    "id": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zcXhNSUctbVZXZWpGcElYXzNpUm0tMzZ3UU1JRFVUUkJrcEpZaE45WkJFanQyaUhkSUVIamY2R0Q3SllPLWVtV09YN0JlWGJhc3lpdTBSSVI?oc=5",
    "title": "「日野町事件」25年間、歌で支援する京都市東山区のシンガーソングライター 「力をいただく」 - 京都新聞デジタル",
@@ -5232,9 +5256,9 @@
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZbFhQckp1Qm55QkpPOFVkZnpLanRQX09neEp2b3VGTUl3NjJmNDdYNWVsdnNIOTc5NkpCbko5d3N0QU9lZWVHRGtSOXQxMGNUZFdLeUJad0Iyb3FxRmc?oc=5",
-   "title": "滋賀県日野町の天気予報（きょう・あす・週間） - 日テレNEWS NNN",
+   "title": "滋賀県日野町の天気 - 日テレNEWS NNN",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZbFhQckp1Qm55QkpPOFVkZnpLanRQX09neEp2b3VGTUl3NjJmNDdYNWVsdnNIOTc5NkpCbko5d3N0QU9lZWVHRGtSOXQxMGNUZFdLeUJad0Iyb3FxRmc?oc=5",
-   "summary": "滋賀県日野町の天気予報（きょう・あす・週間）&nbsp;&nbsp;日テレNEWS NNN",
+   "summary": "滋賀県日野町の天気&nbsp;&nbsp;日テレNEWS NNN",
    "date": "2026-08-19T07:42:06+09:00",
    "source_id": "gnews",
    "source_name": "報道横断検索（Googleニュース）",
